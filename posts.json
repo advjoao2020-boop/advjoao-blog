@@ -1,0 +1,334 @@
+[
+  {
+    "id": "conteudo-adulto-plataformas",
+    "slug": "conteudo-adulto-plataformas",
+    "title": "Conteúdo adulto nas plataformas digitais: como estruturar proteção jurídica",
+    "excerpt": "Imagem, exclusividade, provas e canais de resposta exigem uma estratégia jurídica desenhada para o ecossistema creator.",
+    "content": null,
+    "image": "images/conteudo-adulto-plataformas.webp",
+    "imageAlt": "Cadeado de aço inoxidável fechado sobre fundo preto",
+    "imageCredit": "rawpixel / rawpixel (CC0 1.0)",
+    "imageSourceUrl": "https://www.rawpixel.com/image/6021135/photo-image-public-domain-free",
+    "imageLicense": "CC0 1.0",
+    "date": "2026-10-14",
+    "dateLabel": "14 out 2026",
+    "author": "João Victor de Oliveira Rego",
+    "category": "Conteúdo adulto",
+    "readTime": "7 min de leitura",
+    "accent": "#c9a962",
+    "body": [
+      {
+        "heading": "Um ecossistema que pede atenção específica",
+        "paragraphs": [
+          "Criadores que monetizam conteúdo exclusivo lidam com relações digitais que vão além de uma simples publicação. Há regras de plataforma, contratos, direitos sobre imagem, autoria, privacidade e a necessidade de preservar a exclusividade do material.",
+          "A atuação jurídica precisa compreender a dinâmica do setor sem expor desnecessariamente quem busca orientação. Discrição, leitura do contexto e registro organizado das informações são elementos centrais desde o primeiro contato."
+        ]
+      },
+      {
+        "heading": "Prevenção, prova e resposta",
+        "paragraphs": [
+          "Quando há circulação de conteúdo não autorizado, o ponto de partida é reunir elementos que permitam identificar onde, quando e como a divulgação ocorreu. Links, perfis, capturas de tela, nomes de usuário e comunicações relevantes ajudam a organizar uma análise mais consistente.",
+          "Além da resposta a incidentes, contratos claros e uma estratégia de proteção de imagem podem reduzir ambiguidades em parcerias, licenças e processos de criação de conteúdo."
+        ]
+      }
+    ],
+    "checklist": [
+      "Organize links, URLs, perfis, datas e registros relevantes.",
+      "Evite compartilhar material sensível além do necessário para a análise.",
+      "Verifique contratos, autorizações e regras aplicáveis às plataformas envolvidas."
+    ],
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "imageModifications": "Redimensionada e convertida para WebP; fundo preto estendido para formato 16:9"
+  },
+  {
+    "id": "perfis-falsos-instagram-tiktok",
+    "slug": "perfis-falsos-instagram-tiktok",
+    "title": "Perfis falsos no Instagram e TikTok: o que fazer ao identificar uma fraude",
+    "excerpt": "Como documentar, preservar evidências e organizar uma resposta diante de contas que usam indevidamente sua imagem.",
+    "content": null,
+    "image": "images/perfis-falsos-instagram-tiktok.webp",
+    "imageAlt": "Máscaras decorativas sobre uma prateleira com livros antigos",
+    "imageCredit": "cometstarmoon / Flickr (CC BY 2.0)",
+    "imageSourceUrl": "https://www.flickr.com/photos/45499571@N00/5546943434",
+    "imageLicense": "CC BY 2.0",
+    "date": "2026-10-12",
+    "dateLabel": "12 out 2026",
+    "author": "João Victor de Oliveira Rego",
+    "category": "Plataformas",
+    "readTime": "6 min de leitura",
+    "accent": "#7b9a88",
+    "body": [
+      {
+        "heading": "A conta falsa não deve ser tratada como um detalhe",
+        "paragraphs": [
+          "Perfis que usam nome, imagem ou conteúdos de terceiros podem confundir seguidores, afetar reputação e até servir de instrumento para golpes. Em plataformas com grande alcance, a velocidade de circulação torna a documentação inicial especialmente importante.",
+          "Antes de qualquer medida, vale registrar o perfil, a URL, a identidade visual utilizada, as publicações relevantes e eventuais contatos feitos por pessoas que foram induzidas a erro."
+        ]
+      },
+      {
+        "heading": "A resposta depende da situação concreta",
+        "paragraphs": [
+          "Os mecanismos internos de denúncia das plataformas são uma parte possível da estratégia, mas não substituem a análise dos direitos envolvidos. Dependendo do caso, podem coexistir questões de imagem, marca, fraude, privacidade e responsabilidade civil.",
+          "Uma orientação adequada considera as regras da rede, a preservação das evidências e os canais jurídicos cabíveis, sempre evitando criar exposição adicional para a pessoa afetada."
+        ]
+      }
+    ],
+    "checklist": [
+      "Registre o perfil falso e as publicações antes de qualquer alteração.",
+      "Preserve links, nomes de usuário e comunicações recebidas por seguidores.",
+      "Evite confrontos públicos que possam ampliar a visibilidade da fraude."
+    ],
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageModifications": "Redimensionada e convertida para WebP"
+  },
+  {
+    "id": "telegram-reddit-foruns",
+    "slug": "telegram-reddit-foruns",
+    "title": "Telegram, Reddit e fóruns: por que a estratégia de remoção começa pelas evidências",
+    "excerpt": "Contexto, URLs, registros e cronologia são fundamentais para conduzir medidas contra conteúdo não autorizado.",
+    "content": null,
+    "image": "images/telegram-reddit-foruns.webp",
+    "imageAlt": "Cabos de rede azuis, amarelos e verdes conectados a um switch em um rack",
+    "imageCredit": "Open Grid Scheduler / Grid Engine / Flickr (CC0 1.0)",
+    "imageSourceUrl": "https://www.flickr.com/photos/29155878@N03/16480450157",
+    "imageLicense": "CC0 1.0",
+    "date": "2026-10-08",
+    "dateLabel": "08 out 2026",
+    "author": "João Victor de Oliveira Rego",
+    "category": "Privacidade",
+    "readTime": "5 min de leitura",
+    "accent": "#b48e5d",
+    "body": [
+      {
+        "heading": "O registro do contexto faz diferença",
+        "paragraphs": [
+          "Comunidades, fóruns e canais podem ter lógicas próprias de publicação, moderação e compartilhamento. Por isso, uma estratégia de remoção não se limita a uma captura de tela isolada: ela exige contexto sobre a origem, os links, os usuários envolvidos e a forma de circulação do material.",
+          "A preservação organizada das evidências contribui para avaliar medidas de plataforma e caminhos jurídicos de forma responsável."
+        ]
+      },
+      {
+        "heading": "Discrição também é parte da estratégia",
+        "paragraphs": [
+          "Em situações que envolvem conteúdo sensível, uma reação improvisada pode ampliar a exposição. A condução deve equilibrar a urgência da situação com a necessidade de manter registros adequados e proteger a privacidade da pessoa afetada.",
+          "Cada plataforma e cada caso apresentam particularidades. Por isso, a orientação jurídica é construída a partir dos fatos, das provas disponíveis e dos direitos que possam estar envolvidos."
+        ]
+      }
+    ],
+    "checklist": [
+      "Anote a URL exata, o nome do canal, comunidade ou perfil e a data de visualização.",
+      "Guarde registros em local seguro e evite redistribuir o conteúdo ao produzir provas.",
+      "Considere a sensibilidade do material ao definir a forma de comunicação e documentação."
+    ],
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "imageModifications": "Redimensionada e convertida para WebP"
+  },
+  {
+    "id": "contratos-creators",
+    "slug": "contratos-creators",
+    "title": "O que um contrato com creator precisa prever antes da campanha",
+    "excerpt": "Escopo, imagem, exclusividade e entregas: pontos que tornam uma parceria mais clara para todos.",
+    "content": null,
+    "image": "images/contratos-creators.webp",
+    "imageAlt": "Caneta-tinteiro sobre folhas de um contrato impresso",
+    "imageCredit": "Visual Content / Flickr (CC BY 2.0)",
+    "imageSourceUrl": "https://www.flickr.com/photos/143601516@N03/27571322193",
+    "imageLicense": "CC BY 2.0",
+    "date": "2026-10-01",
+    "dateLabel": "01 out 2026",
+    "author": "João Victor de Oliveira Rego",
+    "category": "Contratos digitais",
+    "readTime": "6 min de leitura",
+    "accent": "#c9a962",
+    "body": [
+      {
+        "heading": "Transforme o briefing em entregas verificáveis",
+        "paragraphs": [
+          "Antes de iniciar a campanha, marca e creator precisam saber o que está sendo contratado. O escopo deve identificar formatos, quantidade de peças, canais e calendário, além de esclarecer se estão incluídos roteiro, gravação, edição ou participação em eventos. Uma contratação de dois vídeos para um perfil não deve deixar implícita a entrega dos arquivos brutos ou de versões adicionais para outras plataformas.",
+          "Defina quem aprova o conteúdo, quanto tempo terá para responder e quantas rodadas de ajustes estão incluídas. Separe correções de uma mudança de briefing, que pode exigir renegociação de prazo e preço. Também vale combinar como será identificado o caráter publicitário da publicação e quem confere as informações sobre o produto. O documento precisa traduzir o funcionamento real da campanha, não apenas reproduzir um modelo genérico."
+        ]
+      },
+      {
+        "heading": "Separe a criação dos direitos de uso",
+        "paragraphs": [
+          "Pagar pela produção não significa adquirir automaticamente todos os direitos sobre a obra. A Lei de Direitos Autorais diferencia modalidades de utilização: autorização para publicar em um canal não se estende, por si só, a qualquer outro uso. Especifique se a marca poderá republicar a peça, editar trechos ou utilizá-la em anúncios pagos. Delimite prazo, território e canais, inclusive quando a publicidade for veiculada pelo perfil do creator.",
+          "Licença de uso e cessão de direitos não são equivalentes. Na licença, a autorização pode ficar restrita à campanha; na cessão, há transferência de direitos patrimoniais nos limites contratados. A lei exige que a cessão seja escrita e indique objeto, tempo, lugar e preço. Os direitos morais do autor não são transferidos. Trate também da autorização para usar imagem, nome e voz: ela não se confunde com os direitos sobre o vídeo ou a fotografia."
+        ]
+      },
+      {
+        "heading": "Delimite exclusividade e materiais de terceiros",
+        "paragraphs": [
+          "Uma cláusula de exclusividade precisa esclarecer qual conflito pretende evitar. Em vez de proibir toda parceria futura, identifique concorrentes ou categorias de produtos, duração e canais abrangidos. Verifique compromissos anteriores do creator e eventuais exceções. A restrição deve ser negociada junto com a remuneração, considerando as oportunidades que ficará impedido de aceitar. Expressões vagas, como exclusividade em todo o mercado digital, tendem a gerar interpretações diferentes.",
+          "Música, fotografias, ilustrações e participação de outras pessoas exigem atenção própria. Combine quem obtém as licenças e autorizações aplicáveis e quem guarda os respectivos comprovantes. Um recurso disponível em uma rede social pode ter condições diferentes para publicidade ou para circulação fora dela. Ao mesmo tempo, nem toda reutilização é ilícita: a análise considera autorizações existentes e limitações legais, como certas citações e paródias, quando seus requisitos estão presentes."
+        ]
+      },
+      {
+        "heading": "Preveja pagamento, encerramento e imprevistos",
+        "paragraphs": [
+          "Registre valores, vencimentos e condições de pagamento, separando produção, direitos de uso e despesas quando isso fizer sentido. Se houver remuneração variável, explique como será apurada e quais registros poderão ser consultados. Relatórios de alcance podem ser entregáveis, mas não equivalem a uma garantia de vendas ou de distribuição pela plataforma. Ajuste o contrato ao que cada parte consegue efetivamente realizar e comprovar.",
+          "Por fim, organize a resposta a atrasos, cancelamento, indisponibilidade da plataforma e incidentes que afetem a campanha. Defina como serão comunicados, se haverá oportunidade de correção e como será tratado o trabalho já executado. Esclareça também o destino das publicações e dos anúncios ao terminar a autorização de uso. A revisão jurídica deve considerar esses cenários antes da assinatura, especialmente quando agência, marca e creator dividem responsabilidades."
+        ]
+      }
+    ],
+    "checklist": [
+      "Defina entregas, calendário, aprovação e limites das revisões.",
+      "Delimite os usos da obra e da imagem, incluindo anúncios, prazo e canais.",
+      "Negocie a exclusividade e confira licenças de materiais de terceiros.",
+      "Registre pagamento, cancelamento e destino do conteúdo após a campanha."
+    ],
+    "sources": [
+      {
+        "label": "Lei de Direitos Autorais — Lei nº 9.610/1998, arts. 27, 29, 31, 37 e 46 a 50",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm"
+      },
+      {
+        "label": "Código Civil — proteção do nome, da imagem e da vida privada, arts. 18 a 21",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "updatedAt": "22 nov 2026",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageModifications": "Redimensionada e convertida para WebP"
+  },
+  {
+    "id": "remocao-conteudo",
+    "slug": "remocao-conteudo",
+    "title": "Conteúdo divulgado sem autorização: por onde começar",
+    "excerpt": "Medidas iniciais para documentar o caso, preservar provas e buscar a proteção adequada.",
+    "content": null,
+    "image": "images/remocao-conteudo.webp",
+    "imageAlt": "Tecla \"delete\" de um teclado branco em close",
+    "imageCredit": "Ervins Strauhmanis / Flickr (CC BY 2.0)",
+    "imageSourceUrl": "https://www.flickr.com/photos/76523360@N03/10135243453",
+    "imageLicense": "CC BY 2.0",
+    "date": "2026-09-25",
+    "dateLabel": "25 set 2026",
+    "author": "João Victor de Oliveira Rego",
+    "category": "Creators",
+    "readTime": "5 min de leitura",
+    "accent": "#7b9a88",
+    "body": [
+      {
+        "heading": "Documente sem ampliar a exposição",
+        "paragraphs": [
+          "Ao identificar uma divulgação que parece não autorizada, registre onde o conteúdo está disponível antes de iniciar denúncias ou contatos. Guarde a URL específica da publicação, o endereço do perfil, o nome de usuário e a data da visualização. Capturas de tela devem mostrar o contexto, não apenas a imagem isolada. Anote também se o material apareceu em uma rede social, em um site ou nos resultados de um buscador.",
+          "Organize esses registros em local protegido e limite o acesso a quem participa da análise. Evite republicar o material para denunciar publicamente ou encaminhá-lo a várias pessoas em busca de ajuda. Preserve mensagens relacionadas à divulgação e os protocolos de atendimento. A necessidade de outras formas de documentação, como uma ata notarial, depende do caso; ela não é uma etapa obrigatória para toda denúncia de plataforma."
+        ]
+      },
+      {
+        "heading": "Identifique o direito envolvido e o alcance da autorização",
+        "paragraphs": [
+          "A resposta muda conforme o conteúdo e a forma de utilização. Uma fotografia usada em publicidade, uma obra copiada e um vídeo íntimo exposto podem envolver fundamentos diferentes. Reúna contratos e autorizações para verificar quem podia usar o material, em quais canais e por quanto tempo. Consentir com a gravação ou com uma publicação específica não significa necessariamente autorizar novas formas de divulgação.",
+          "Também não é correto concluir que toda reutilização é ilícita apenas porque não houve uma autorização nova. Uma licença anterior pode abranger o uso, e a legislação autoral admite limitações em determinadas situações. É preciso avaliar finalidade, extensão e contexto. Em conteúdo adulto produzido para exploração comercial, o caráter privado e a aplicação da regra específica para imagens íntimas não devem ser presumidos apenas porque há nudez."
+        ]
+      },
+      {
+        "heading": "Use uma notificação adequada ao caso",
+        "paragraphs": [
+          "Para nudez ou atos sexuais de caráter privado divulgados sem autorização dos participantes, o artigo 21 do Marco Civil prevê uma hipótese específica de responsabilidade do provedor de aplicações. A norma considera a falta de atuação diligente após notificação pelo participante ou seu representante legal, dentro dos limites técnicos do serviço. Não é uma regra automática para retirar qualquer conteúdo que alguém considere indevido.",
+          "Nessa hipótese, a notificação deve permitir identificar especificamente o material e verificar a legitimidade de quem apresenta o pedido. Use o canal apropriado, indique os links e explique objetivamente a situação, sem enviar informações sensíveis além do necessário. Guarde a confirmação de envio e as respostas. Se houver ameaça, extorsão ou risco à segurança, busque orientação jurídica e avaliação das medidas policiais cabíveis, sem depender apenas do procedimento de denúncia."
+        ]
+      },
+      {
+        "heading": "Distinga retirada na origem de desindexação",
+        "paragraphs": [
+          "Remover na origem significa tornar o conteúdo indisponível no site ou serviço que o publica. Desindexar significa retirá-lo dos resultados de um buscador, sem necessariamente apagar a página. O Google oferece um procedimento para solicitar a remoção de conteúdo sexual pessoal real ou falso da Pesquisa. A pessoa retratada ou seu representante pode apresentar o pedido com os URLs indicados, sujeito à análise das políticas aplicáveis.",
+          "Mesmo quando um resultado deixa de aparecer no Google, o material pode continuar acessível pelo link direto, em outro buscador ou em cópias. Por isso, pedidos à plataforma de origem e ao buscador podem ter funções complementares. Acompanhe protocolos e registre novos endereços sem ampliar a circulação do conteúdo. A necessidade de medida judicial, identificação de responsáveis ou reparação deve ser avaliada conforme os fatos; nenhum canal assegura retirada integral ou prazo garantido."
+        ]
+      }
+    ],
+    "checklist": [
+      "Registre URLs específicas, perfis, contexto e datas antes de denunciar.",
+      "Preserve contratos e autorizações e guarde as evidências com acesso restrito.",
+      "Escolha o canal adequado e documente a notificação e suas respostas.",
+      "Separe pedidos de retirada na origem dos pedidos de desindexação no Google."
+    ],
+    "sources": [
+      {
+        "label": "Marco Civil da Internet — Lei nº 12.965/2014, art. 21",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm"
+      },
+      {
+        "label": "Google — Remover conteúdo sexual pessoal da Pesquisa Google",
+        "url": "https://support.google.com/websearch/answer/16305143?hl=pt-BR"
+      },
+      {
+        "label": "Lei de Direitos Autorais — autorizações e limitações, arts. 29, 31 e 46 a 48",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm"
+      }
+    ],
+    "updatedAt": "22 nov 2026",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageModifications": "Redimensionada e convertida para WebP"
+  },
+  {
+    "id": "marca-digital",
+    "slug": "marca-digital",
+    "title": "Sua marca está pronta para crescer no ambiente digital?",
+    "excerpt": "O registro é uma etapa relevante para dar consistência e proteção à presença da marca.",
+    "content": null,
+    "image": "images/marca-digital.webp",
+    "imageAlt": "Balança da justiça de metal sobre uma mesa diante de uma parede de tijolos",
+    "imageCredit": "allenallen1910 / Flickr (CC BY 2.0)",
+    "imageSourceUrl": "https://www.flickr.com/photos/146141712@N06/33877746725",
+    "imageLicense": "CC BY 2.0",
+    "date": "2026-09-18",
+    "dateLabel": "18 set 2026",
+    "author": "João Victor de Oliveira Rego",
+    "category": "Marcas",
+    "readTime": "4 min de leitura",
+    "accent": "#b48e5d",
+    "body": [
+      {
+        "heading": "Um perfil disponível não substitui o registro da marca",
+        "paragraphs": [
+          "Ter um nome de usuário nas redes sociais, um domínio e uma empresa aberta não significa ter o registro da marca. São identificações com funções diferentes: o nome empresarial identifica a empresa, o domínio corresponde ao endereço na internet e a marca distingue produtos ou serviços. O INPI é o órgão responsável pelo registro de marcas no Brasil. Essa diferença importa antes de investir em identidade visual, anúncios e expansão.",
+          "Comece identificando o sinal que o público associa ao negócio. Pode ser o nome de um creator, uma linha de produtos ou a identificação de um serviço. Verifique quem deverá ser titular do pedido e como essa escolha se relaciona com os contratos do empreendimento. Em projetos com sócios ou parceiros, deixar a titularidade indefinida pode dificultar o licenciamento, uma futura venda ou a saída de uma das pessoas envolvidas."
+        ]
+      },
+      {
+        "heading": "Pesquise antes de consolidar o nome",
+        "paragraphs": [
+          "O INPI recomenda buscar marcas anteriores em sua base antes de apresentar um pedido. A pesquisa não deve se limitar a encontrar uma palavra exatamente igual: nomes semelhantes podem gerar conflito quando identificam produtos ou serviços relacionados. Considere variações de escrita e pronúncia, além dos elementos que tornam o sinal reconhecível. A disponibilidade de um endereço eletrônico não responde a essa análise, pois os critérios e os registros são diferentes.",
+          "Uma busca sem resultados idênticos não garante a concessão. A avaliação considera outros requisitos, como a capacidade de distinguir a origem de um produto ou serviço, além de possíveis direitos anteriores. Se aparecer uma marca semelhante, não conclua automaticamente que o nome está proibido ou livre: é necessário examinar o conjunto e as atividades envolvidas. Investigar antes de encomendar embalagens e campanhas permite decidir com mais informação."
+        ]
+      },
+      {
+        "heading": "Relacione a proteção às atividades do negócio",
+        "paragraphs": [
+          "O pedido deve indicar os produtos ou serviços que a marca identifica, organizados na classificação adotada pelo INPI. A escolha não decorre apenas do fato de o negócio funcionar pela internet. Uma loja virtual de roupas, uma plataforma de software e um projeto de cursos têm atividades distintas. Descrever essas atividades com precisão é mais útil do que tentar enquadrar tudo em uma categoria genérica de atuação digital.",
+          "Considere o que já é oferecido e os projetos de expansão compatíveis com a atividade do titular. Um creator que passa a vender produtos físicos pode precisar reavaliar a estratégia construída para seus serviços. O registro não cobre automaticamente qualquer setor, e a proteção brasileira não equivale a um registro mundial. Também convém avaliar a apresentação do sinal: proteger um conjunto com nome e desenho pode ter alcance diferente de proteger o elemento verbal."
+        ]
+      },
+      {
+        "heading": "Acompanhe o processo e organize o uso da marca",
+        "paragraphs": [
+          "Protocolar o pedido é o início de um procedimento, não a confirmação de que o registro foi concedido. Acompanhe as publicações na Revista da Propriedade Industrial e os prazos aplicáveis a eventuais exigências ou manifestações. O INPI oferece alertas complementares, mas informa que eles não substituem a consulta à revista. Depois da concessão, organize os documentos e o calendário de renovação: o registro pode ser renovado a cada dez anos.",
+          "No cotidiano digital, estabeleça quem administra perfis, domínios e arquivos da identidade visual. Se terceiros puderem usar a marca, documente os limites dessa autorização e o que acontece ao terminar a parceria. Registre situações de uso suspeito com links e contexto, sem presumir infração em toda menção ao nome. Uma estratégia coerente combina registro, contratos e gestão dos canais; não depende apenas de reagir quando surge um perfil semelhante."
+        ]
+      }
+    ],
+    "checklist": [
+      "Diferencie marca, nome empresarial, domínio e nome de usuário nas redes.",
+      "Pesquise sinais semelhantes no INPI antes de consolidar a identidade.",
+      "Defina titularidade e produtos ou serviços compatíveis com a atividade.",
+      "Acompanhe o pedido na RPI e organize renovações e autorizações de uso."
+    ],
+    "sources": [
+      {
+        "label": "INPI — Guia Básico de Marcas",
+        "url": "https://www.gov.br/inpi/pt-br/servicos/marcas/guia-basico"
+      },
+      {
+        "label": "INPI — Classificação de produtos e serviços",
+        "url": "https://www.gov.br/inpi/pt-br/servicos/marcas/classificacao-marcas"
+      },
+      {
+        "label": "INPI — Marca x Nome Empresarial x Domínio",
+        "url": "https://www.gov.br/inpi/pt-br/plataforma-integrada-de-atendimento/marca-x-nome-empresarial-x-dominio"
+      }
+    ],
+    "updatedAt": "22 nov 2026",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageModifications": "Redimensionada e convertida para WebP"
+  }
+]
