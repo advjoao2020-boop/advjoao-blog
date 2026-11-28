@@ -6,10 +6,10 @@
     "excerpt": "Imagem, exclusividade, provas e canais de resposta exigem uma estratégia jurídica desenhada para o ecossistema creator.",
     "content": null,
     "image": "images/conteudo-adulto-plataformas.webp",
-    "imageAlt": "Cadeado de aço inoxidável fechado sobre fundo preto",
-    "imageCredit": "rawpixel / rawpixel (CC0 1.0)",
-    "imageSourceUrl": "https://www.rawpixel.com/image/6021135/photo-image-public-domain-free",
-    "imageLicense": "CC0 1.0",
+    "imageAlt": "Mãos digitando em um laptop em um ambiente escuro",
+    "imageCredit": "Sora Shimazaki / Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/crop-unrecognizable-man-typing-on-laptop-in-obscurity-5926399/",
+    "imageLicense": "Licença Pexels (uso comercial livre)",
     "date": "2026-10-14",
     "dateLabel": "14 out 2026",
     "author": "João Victor de Oliveira Rego",
@@ -37,8 +37,7 @@
       "Evite compartilhar material sensível além do necessário para a análise.",
       "Verifique contratos, autorizações e regras aplicáveis às plataformas envolvidas."
     ],
-    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "imageModifications": "Redimensionada e convertida para WebP; fundo preto estendido para formato 16:9"
+    "imageLicenseUrl": "https://www.pexels.com/license/"
   },
   {
     "id": "perfis-falsos-instagram-tiktok",
@@ -47,10 +46,10 @@
     "excerpt": "Como documentar, preservar evidências e organizar uma resposta diante de contas que usam indevidamente sua imagem.",
     "content": null,
     "image": "images/perfis-falsos-instagram-tiktok.webp",
-    "imageAlt": "Máscaras decorativas sobre uma prateleira com livros antigos",
-    "imageCredit": "cometstarmoon / Flickr (CC BY 2.0)",
-    "imageSourceUrl": "https://www.flickr.com/photos/45499571@N00/5546943434",
-    "imageLicense": "CC BY 2.0",
+    "imageAlt": "Pessoa com o rosto coberto por uma máscara branca e cabelos à frente",
+    "imageCredit": "Engin Akyurt / Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/person-covering-face-with-a-white-mask-6605434/",
+    "imageLicense": "Licença Pexels (uso comercial livre)",
     "date": "2026-10-12",
     "dateLabel": "12 out 2026",
     "author": "João Victor de Oliveira Rego",
@@ -78,8 +77,7 @@
       "Preserve links, nomes de usuário e comunicações recebidas por seguidores.",
       "Evite confrontos públicos que possam ampliar a visibilidade da fraude."
     ],
-    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "imageModifications": "Redimensionada e convertida para WebP"
+    "imageLicenseUrl": "https://www.pexels.com/license/"
   },
   {
     "id": "telegram-reddit-foruns",
@@ -88,10 +86,10 @@
     "excerpt": "Contexto, URLs, registros e cronologia são fundamentais para conduzir medidas contra conteúdo não autorizado.",
     "content": null,
     "image": "images/telegram-reddit-foruns.webp",
-    "imageAlt": "Cabos de rede azuis, amarelos e verdes conectados a um switch em um rack",
-    "imageCredit": "Open Grid Scheduler / Grid Engine / Flickr (CC0 1.0)",
-    "imageSourceUrl": "https://www.flickr.com/photos/29155878@N03/16480450157",
-    "imageLicense": "CC0 1.0",
+    "imageAlt": "Lupa sobre uma página com gráficos e tabelas",
+    "imageCredit": "RDNE Stock project / Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/a-magnifying-glass-on-a-page-of-various-charts-7947669/",
+    "imageLicense": "Licença Pexels (uso comercial livre)",
     "date": "2026-10-08",
     "dateLabel": "08 out 2026",
     "author": "João Victor de Oliveira Rego",
@@ -119,8 +117,7 @@
       "Guarde registros em local seguro e evite redistribuir o conteúdo ao produzir provas.",
       "Considere a sensibilidade do material ao definir a forma de comunicação e documentação."
     ],
-    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "imageModifications": "Redimensionada e convertida para WebP"
+    "imageLicenseUrl": "https://www.pexels.com/license/"
   },
   {
     "id": "contratos-creators",
@@ -129,10 +126,10 @@
     "excerpt": "Escopo, imagem, exclusividade e entregas: pontos que tornam uma parceria mais clara para todos.",
     "content": null,
     "image": "images/contratos-creators.webp",
-    "imageAlt": "Caneta-tinteiro sobre folhas de um contrato impresso",
-    "imageCredit": "Visual Content / Flickr (CC BY 2.0)",
-    "imageSourceUrl": "https://www.flickr.com/photos/143601516@N03/27571322193",
-    "imageLicense": "CC BY 2.0",
+    "imageAlt": "Mão assinando um documento com uma caneta-tinteiro",
+    "imageCredit": "Cytonn Photography / Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/white-paper-and-silver-fountain-pen-955394/",
+    "imageLicense": "Licença Pexels (uso comercial livre)",
     "date": "2026-10-01",
     "dateLabel": "01 out 2026",
     "author": "João Victor de Oliveira Rego",
@@ -186,8 +183,7 @@
       }
     ],
     "updatedAt": "22 nov 2026",
-    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "imageModifications": "Redimensionada e convertida para WebP"
+    "imageLicenseUrl": "https://www.pexels.com/license/"
   },
   {
     "id": "remocao-conteudo",
@@ -196,10 +192,10 @@
     "excerpt": "Medidas iniciais para documentar o caso, preservar provas e buscar a proteção adequada.",
     "content": null,
     "image": "images/remocao-conteudo.webp",
-    "imageAlt": "Tecla \"delete\" de um teclado branco em close",
-    "imageCredit": "Ervins Strauhmanis / Flickr (CC BY 2.0)",
-    "imageSourceUrl": "https://www.flickr.com/photos/76523360@N03/10135243453",
-    "imageLicense": "CC BY 2.0",
+    "imageAlt": "Close de um teclado preto de laptop",
+    "imageCredit": "Abdelrahman Ahmed / Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/close-up-of-a-modern-laptop-keyboard-31420690/",
+    "imageLicense": "Licença Pexels (uso comercial livre)",
     "date": "2026-09-25",
     "dateLabel": "25 set 2026",
     "author": "João Victor de Oliveira Rego",
@@ -257,8 +253,7 @@
       }
     ],
     "updatedAt": "22 nov 2026",
-    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "imageModifications": "Redimensionada e convertida para WebP"
+    "imageLicenseUrl": "https://www.pexels.com/license/"
   },
   {
     "id": "marca-digital",
@@ -267,10 +262,10 @@
     "excerpt": "O registro é uma etapa relevante para dar consistência e proteção à presença da marca.",
     "content": null,
     "image": "images/marca-digital.webp",
-    "imageAlt": "Balança da justiça de metal sobre uma mesa diante de uma parede de tijolos",
-    "imageCredit": "allenallen1910 / Flickr (CC BY 2.0)",
-    "imageSourceUrl": "https://www.flickr.com/photos/146141712@N06/33877746725",
-    "imageLicense": "CC BY 2.0",
+    "imageAlt": "Balança dourada da justiça ao lado de um laptop",
+    "imageCredit": "Katrin Bolovtsova / Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/a-golden-balance-scale-beside-a-laptop-6077797/",
+    "imageLicense": "Licença Pexels (uso comercial livre)",
     "date": "2026-09-18",
     "dateLabel": "18 set 2026",
     "author": "João Victor de Oliveira Rego",
@@ -328,7 +323,6 @@
       }
     ],
     "updatedAt": "22 nov 2026",
-    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "imageModifications": "Redimensionada e convertida para WebP"
+    "imageLicenseUrl": "https://www.pexels.com/license/"
   }
 ]
